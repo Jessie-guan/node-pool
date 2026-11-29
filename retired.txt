@@ -31,3 +31,4 @@ https://raw.githubusercontent.com/crossxxs/ClashNode/main/SG.yaml	2026-11-28 15:
 https://raw.githubusercontent.com/crossxxs/ClashNode/main/TW.yaml	2026-11-28 15:18	HTTPError
 https://raw.githubusercontent.com/aiboboxx/clashfree/main/jp.yaml	2026-11-28 15:18	HTTPError
 https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg	2026-11-28 15:18	连续3次零产出
+https://raw.githubusercontent.com/aiboboxx/clashfree/master/README.md	2026-11-29 03:38	连续3次零产出
