@@ -351,9 +351,21 @@ def probe(max_nodes=2500, max_test_bandwidth=100):
     所以改为分批处理，每批 2500 个。"""
     all_nodes = json.load(io.open(POOL_JSON, encoding="utf-8"))
     log(f"池中共 {len(all_nodes)} 个节点")
-    if len(all_nodes) > max_nodes:
-        log(f"节点过多，本轮取前 {max_nodes} 个（其余下轮轮换）")
-    nodes = all_nodes[:max_nodes]
+
+    # ---- TCP 预筛：先筛掉服务器都连不上的，再按握手速度取前 N ----
+    try:
+        import tcpscreen
+        nodes = tcpscreen.prescreen(
+            all_nodes, timeout=2.0, concurrency=1500,
+            top_n=max_nodes, log=log)
+        if not nodes:
+            log("TCP 预筛后无可用节点，回退到原逻辑")
+            nodes = all_nodes[:max_nodes]
+    except Exception as e:
+        log(f"TCP 预筛失败（{type(e).__name__}: {e}），回退到原逻辑")
+        nodes = all_nodes[:max_nodes]
+
+    log(f"交给内核精测：{len(nodes)} 个")
     names = [n["name"] for n in nodes]
 
     os.makedirs(WORK, exist_ok=True)
