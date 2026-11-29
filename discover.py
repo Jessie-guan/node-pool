@@ -352,7 +352,7 @@ def validate(url):
         return 0
 
 
-def search_github(keyword, per_page=10):
+def search_github(keyword, per_page=30):
     """GitHub 搜索仓库，返回 [(owner/repo, stars, updated)]"""
     try:
         q = urllib.parse.quote(keyword)
@@ -384,7 +384,7 @@ def build_candidates():
     log("GitHub 搜索仓库...")
     seen_repos = set()
     for kw in KEYWORDS:
-        repos = search_github(kw, per_page=8)
+        repos = search_github(kw, per_page=30)
         for full, stars, upd in repos:
             if full in seen_repos:
                 continue
@@ -403,7 +403,7 @@ def build_candidates():
 
 def main():
     dry = "--dry" in sys.argv
-    limit = 30
+    limit = 300
     for i, a in enumerate(sys.argv):
         if a == "--limit" and i + 1 < len(sys.argv):
             try:
@@ -439,7 +439,7 @@ def main():
         return (u, n)
 
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=40) as ex:
+    with ThreadPoolExecutor(max_workers=64) as ex:
         for u, n in ex.map(work, todo):
             if n >= 5:      # 至少 5 个节点才算有效源
                 good.append((u, n))
