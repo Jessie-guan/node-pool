@@ -345,7 +345,7 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=4000, max_test_bandwidth=60):
+def probe(max_nodes=6000, max_test_bandwidth=100):
     """测延迟 + 抽样测带宽。
     max_nodes 控制单次喂给内核的节点数：太大内核加载慢（6000 会超时），
     所以改为分批处理，每批 2500 个。"""
@@ -411,7 +411,7 @@ def probe(max_nodes=4000, max_test_bandwidth=60):
                     if done[0] % 400 == 0:
                         log(f"  进度 {done[0]}/{len(targets)}  通过 {len(results)}")
 
-        ths = [threading.Thread(target=worker, daemon=True) for _ in range(100)]
+        ths = [threading.Thread(target=worker, daemon=True) for _ in range(200)]
         t0 = time.time()
         for t in ths:
             t.start()
