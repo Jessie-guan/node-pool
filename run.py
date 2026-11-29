@@ -345,17 +345,14 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=6000, max_test_bandwidth=25, batch_size=1200):
-    """测延迟 + 抽样测带宽（分批模式）
+def probe(max_nodes=6000, max_test_bandwidth=220, batch_size=1200):
+    """测延迟 + 测带宽（两阶段分离）
 
-    策略：
-      1. TCP 预筛：23903 → 能连的（约 1500）→ 按握手速度排序
-      2. 分批喂给内核：每批 batch_size 个（1200 以内内核稳定）
-      3. 合并所有批次结果
+    阶段 1：分批测延迟（每批 1200 个，内核稳定）
+    阶段 2：所有通过延迟的节点统一测带宽（不再每批只挑 25 个）
 
-    为什么分批：
-      内核一次加载超过 2500 个会崩（实测），但 1200 个 85ms 就能加载。
-      分批后能测的节点数从 1200 提升到 max_nodes。
+    这是关键改进：之前每批只挑最快 25 个测带宽，
+    导致 100 多个通过延迟的节点被白白丢掉。
     """
     all_nodes = json.load(io.open(POOL_JSON, encoding="utf-8"))
     log(f"池中共 {len(all_nodes)} 个节点")
@@ -375,29 +372,218 @@ def probe(max_nodes=6000, max_test_bandwidth=25, batch_size=1200):
 
     log(f"预筛后共 {len(pool)} 个待测")
 
-    # ---- 分批 ----
-    batches = [pool[i:i + batch_size] for i in range(0, len(pool), batch_size)]
-    log(f"分 {len(batches)} 批，每批最多 {batch_size} 个")
+    byname = {n["name"]: n for n in pool}
 
-    all_alive = []
+    # ============ 阶段 1：分批测延迟 ============
+    batches = [pool[i:i + batch_size] for i in range(0, len(pool), batch_size)]
+    log(f"\n【阶段 1】测延迟，分 {len(batches)} 批")
+
+    all_delays = {}
     for bi, batch in enumerate(batches, 1):
-        log(f"\n{'='*50}")
-        log(f"第 {bi}/{len(batches)} 批：{len(batch)} 个节点")
-        alive = _probe_batch(batch, max_test_bandwidth, bi)
-        all_alive.extend(alive)
-        log(f"第 {bi} 批完成：通过 {len(alive)} 个，累计 {len(all_alive)} 个")
+        log(f"  第 {bi}/{len(batches)} 批：{len(batch)} 个")
+        delays = _probe_delay(batch, bi)
+        all_delays.update(delays)
+        log(f"  第 {bi} 批通过 {len(delays)} 个，累计 {len(all_delays)} 个")
+
+    log(f"\n第一阶段完成：延迟通过 {len(all_delays)} 个")
+
+    if not all_delays:
+        return []
+
+    # ============ 阶段 2：统一测带宽 ============
+    passed = [(n, all_delays[n]) for n in all_delays if n in byname]
+    passed.sort(key=lambda x: x[1])          # 按延迟排序（快的优先）
+
+    # 只测延迟最快的 max_test_bandwidth 个（带宽测试串行，每个 4.5s）
+    if len(passed) > max_test_bandwidth:
+        log(f"\n【阶段 2】延迟通过 {len(passed)} 个，只测最快 {max_test_bandwidth} 个带宽")
+        passed = passed[:max_test_bandwidth]
+    else:
+        log(f"\n【阶段 2】测带宽，候选 {len(passed)} 个")
+
+    bw_batches = [passed[i:i + batch_size] for i in range(0, len(passed), batch_size)]
+    log(f"  分 {len(bw_batches)} 批")
+
+    alive = []
+    for bi, batch in enumerate(bw_batches, 1):
+        log(f"  带宽第 {bi}/{len(bw_batches)} 批：{len(batch)} 个")
+        got = _probe_bandwidth(batch, byname, bi + 100)
+        alive.extend(got)
+        log(f"  带宽第 {bi} 批达标 {len(got)} 个，累计 {len(alive)} 个")
 
     # 去重（同名只留带宽最高的）
     seen = {}
-    for n in all_alive:
+    for n in alive:
         k = n["name"]
         if k not in seen or n.get("_bps", 0) > seen[k].get("_bps", 0):
             seen[k] = n
     final = sorted(seen.values(), key=lambda x: -x.get("_bps", 0))
 
-    log(f"\n{'='*50}")
-    log(f"全部批次完成：{len(all_alive)} 个 → 去重后 {len(final)} 个")
+    log(f"\n全部完成：{len(alive)} 个 → 去重后 {len(final)} 个")
     return final
+
+
+def _probe_delay(nodes, batch_idx):
+    """只测延迟（不测带宽）"""
+    if not nodes:
+        return {}
+
+    os.makedirs(WORK, exist_ok=True)
+    cfg = {
+        "mixed-port": MIXED, "allow-lan": False, "mode": "global", "log-level": "warning",
+        "external-controller": "127.0.0.1:19090", "secret": "",
+        "proxies": nodes,
+        "proxy-groups": [{"name": "ALL", "type": "url-test", "url": TEST_URL,
+                          "interval": 3600, "tolerance": 5, "lazy": True,
+                          "proxies": [n["name"] for n in nodes] + ["DIRECT"]}],
+        "rules": ["MATCH,ALL"],
+    }
+    cfg_path = os.path.join(WORK, f"delay_{batch_idx}.yaml")
+    io.open(cfg_path, "w", encoding="utf-8").write(
+        yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False,
+                       default_flow_style=False, width=100000))
+
+    exe = get_mihomo()
+    proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        if not _wait_api():
+            log("    内核未就绪，跳过")
+            return {}
+
+        d = _api("/proxies")["proxies"]
+        skip = {"Selector", "URLTest", "Fallback", "LoadBalance", "Direct",
+                "Reject", "Compatible", "Pass", "RejectDrop", "PassRule"}
+        targets = [k for k, v in d.items() if v.get("type") not in skip]
+
+        results, lock = {}, threading.Lock()
+        q = queue.Queue()
+        for n in targets:
+            q.put(n)
+        done = [0]
+
+        def worker():
+            while True:
+                try:
+                    n = q.get_nowait()
+                except queue.Empty:
+                    return
+                path = (f"/proxies/{urllib.parse.quote(n)}/delay"
+                        f"?timeout=3000&url={urllib.parse.quote(TEST_URL)}")
+                try:
+                    r = _api(path, timeout=8)
+                    dl = r.get("delay", 0)
+                except Exception:
+                    dl = 0
+                with lock:
+                    done[0] += 1
+                    if dl and dl > 0:
+                        results[n] = dl
+
+        ths = [threading.Thread(target=worker, daemon=True) for _ in range(200)]
+        t0 = time.time()
+        for t in ths:
+            t.start()
+        for t in ths:
+            t.join()
+        log(f"    延迟 {time.time()-t0:.0f}s，通过 {len(results)}")
+        return results
+    finally:
+        try:
+            proc.terminate()
+            proc.wait(timeout=5)
+        except Exception:
+            try:
+                proc.kill()
+            except Exception:
+                pass
+
+
+def _probe_bandwidth(passed_pairs, byname, batch_idx):
+    """测带宽（passed_pairs 是 [(name, delay)]）"""
+    if not passed_pairs:
+        return []
+
+    nodes = [byname[n] for n, _ in passed_pairs if n in byname]
+    if not nodes:
+        return []
+
+    os.makedirs(WORK, exist_ok=True)
+    cfg = {
+        "mixed-port": MIXED, "allow-lan": False, "mode": "global", "log-level": "warning",
+        "external-controller": "127.0.0.1:19090", "secret": "",
+        "proxies": nodes,
+        "proxy-groups": [{"name": "ALL", "type": "url-test", "url": TEST_URL,
+                          "interval": 3600, "tolerance": 5, "lazy": True,
+                          "proxies": [n["name"] for n in nodes] + ["DIRECT"]}],
+        "rules": ["MATCH,ALL"],
+    }
+    cfg_path = os.path.join(WORK, f"bw_{batch_idx}.yaml")
+    io.open(cfg_path, "w", encoding="utf-8").write(
+        yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False,
+                       default_flow_style=False, width=100000))
+
+    exe = get_mihomo()
+    proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    alive = []
+    try:
+        if not _wait_api():
+            log("    内核未就绪，跳过")
+            return []
+
+        delay_map = dict(passed_pairs)
+
+        def switch(name):
+            body = json.dumps({"name": name}).encode()
+            req = urllib.request.Request(API + "/proxies/GLOBAL", data=body, method="PUT",
+                                         headers={"Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=10).read()
+
+        def measure(sec=4):
+            proxy = f"http://127.0.0.1:{MIXED}"
+            op = urllib.request.build_opener(
+                urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
+            t0 = time.time()
+            got = 0
+            try:
+                r = op.open(urllib.request.Request(
+                    SPEED_URL, headers={"User-Agent": UA, "Accept": "*/*"}), timeout=12)
+                while time.time() - t0 < sec:
+                    c = r.read(131072)
+                    if not c:
+                        break
+                    got += len(c)
+            except Exception:
+                pass
+            return got / max(time.time() - t0, 0.001)
+
+        for nm, dl in passed_pairs:
+            if nm not in byname:
+                continue
+            try:
+                switch(nm)
+                time.sleep(0.5)
+                bps = measure()
+            except Exception:
+                bps = 0
+            if bps > 8000:
+                px = dict(byname[nm])
+                px["_delay"] = dl
+                px["_bps"] = int(bps)
+                alive.append(px)
+                log(f"    OK {bps*8/1048576:6.2f} Mbps  {dl:>4d}ms  {nm[:38]}")
+
+        return alive
+    finally:
+        try:
+            proc.terminate()
+            proc.wait(timeout=5)
+        except Exception:
+            try:
+                proc.kill()
+            except Exception:
+                pass
 
 
 def _probe_batch(nodes, max_test_bandwidth, batch_idx=1):
