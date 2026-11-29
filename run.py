@@ -345,7 +345,7 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=6000, max_test_bandwidth=100):
+def probe(max_nodes=2500, max_test_bandwidth=100):
     """测延迟 + 抽样测带宽。
     max_nodes 控制单次喂给内核的节点数：太大内核加载慢（6000 会超时），
     所以改为分批处理，每批 2500 个。"""
