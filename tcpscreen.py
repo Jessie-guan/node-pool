@@ -104,6 +104,20 @@ def is_bad_ip(host):
     return False
 
 
+# ============ 协议黑名单（mihomo 内核不兼容，会导致加载失败）============
+BAD_PROTOCOLS = {
+    "anytls",      # 新协议，mihomo 1.19 支持不完整
+    "hysteria",    # v1 版本，兼容性差
+    "ssh",         # 不常用
+    "snell",       # 不常用
+}
+
+
+def is_bad_protocol(node):
+    t = str(node.get("type", "")).lower()
+    return t in BAD_PROTOCOLS
+
+
 def get_endpoint(node):
     """从节点配置里提取 (host, port)"""
     server = node.get("server")
@@ -149,6 +163,10 @@ async def screen(nodes, timeout=2.0, concurrency=1000, log=None):
             done[0] += 1
             return
         host, port = ep
+        # 协议过滤（内核不兼容的）
+        if is_bad_protocol(node):
+            done[0] += 1
+            return
         # 黑名单过滤（CF 等国内不可用的段）
         if is_bad_ip(host):
             done[0] += 1
