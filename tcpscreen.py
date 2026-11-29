@@ -24,6 +24,86 @@ except Exception:
     pass
 
 
+
+
+# ============ IP 黑名单（已实测在国内不可用）============
+
+# Cloudflare 全部 IP 段（GFW 全拦，实测 535 个 0 可用）
+CLOUDFLARE_NETS = [
+    "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22",
+    "103.31.4.0/22", "141.101.64.0/18", "108.162.192.0/18",
+    "190.93.240.0/20", "188.114.96.0/20", "197.234.240.0/22",
+    "198.41.128.0/17", "162.158.0.0/15", "104.16.0.0/13",
+    "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22",
+    "104.28.0.0/14", "104.20.0.0/14", "104.18.0.0/15",
+    "104.17.0.0/16", "104.19.0.0/16", "104.21.0.0/16",
+    "104.22.0.0/16", "104.23.0.0/16", "104.25.0.0/16",
+    "104.26.0.0/16", "104.27.0.0/16",
+    "162.159.0.0/16", "162.158.0.0/16",
+    "172.65.0.0/16", "172.66.0.0/16", "172.67.0.0/16",
+    "172.68.0.0/16", "172.69.0.0/16", "172.70.0.0/16",
+    "172.71.0.0/16",
+    "188.114.96.0/20", "188.114.97.0/24", "188.114.98.0/24", "188.114.99.0/24",
+]
+
+# 其他已知在国内失效的段（Fastly / 部分 CDN）
+OTHER_BAD_NETS = [
+    "151.101.0.0/16",       # Fastly
+    "199.232.0.0/16",       # Fastly
+    "23.235.32.0/20",       # Fastly
+]
+
+
+def _ip_to_int(ip):
+    parts = ip.split(".")
+    if len(parts) != 4:
+        return None
+    try:
+        return (int(parts[0]) << 24) | (int(parts[1]) << 16) | (int(parts[2]) << 8) | int(parts[3])
+    except Exception:
+        return None
+
+
+def _in_net(ip_int, cidr):
+    try:
+        net, bits = cidr.split("/")
+        bits = int(bits)
+        net_int = _ip_to_int(net)
+        if net_int is None:
+            return False
+        mask = (0xFFFFFFFF << (32 - bits)) & 0xFFFFFFFF
+        return (ip_int & mask) == (net_int & mask)
+    except Exception:
+        return False
+
+
+_BAD_CACHE = {}
+
+
+def is_bad_ip(host):
+    """判断 IP 是否在黑名单里（CF 等）"""
+    if host in _BAD_CACHE:
+        return _BAD_CACHE[host]
+
+    # 域名不判断（可能是自己的中转域名）
+    if not all(c.isdigit() or c == "." for c in host):
+        _BAD_CACHE[host] = False
+        return False
+
+    ip_int = _ip_to_int(host)
+    if ip_int is None:
+        _BAD_CACHE[host] = False
+        return False
+
+    for net in CLOUDFLARE_NETS + OTHER_BAD_NETS:
+        if _in_net(ip_int, net):
+            _BAD_CACHE[host] = True
+            return True
+
+    _BAD_CACHE[host] = False
+    return False
+
+
 def get_endpoint(node):
     """从节点配置里提取 (host, port)"""
     server = node.get("server")
@@ -69,6 +149,10 @@ async def screen(nodes, timeout=2.0, concurrency=1000, log=None):
             done[0] += 1
             return
         host, port = ep
+        # 黑名单过滤（CF 等国内不可用的段）
+        if is_bad_ip(host):
+            done[0] += 1
+            return
         async with sem:
             ms = await check_one(host, port, timeout)
         done[0] += 1
