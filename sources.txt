@@ -99,10 +99,8 @@ https://raw.githubusercontent.com/dalazhi/v2ray/main/clash.yaml
 https://raw.githubusercontent.com/dalazhi/v2ray/master/nodes.yaml
 https://raw.githubusercontent.com/dalazhi/v2ray/main/nodes.yaml
 https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/list.yml
-https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/master/mihomo.yaml
 https://raw.githubusercontent.com/anaer/Sub/master/proxies.yaml
 https://raw.githubusercontent.com/anaer/Sub/main/proxies.yaml
-https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/main/mihomo.yaml
 https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md
 https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/README.md
@@ -121,16 +119,8 @@ https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash.yaml
 https://raw.githubusercontent.com/hello-world-1989/cn-news/master/clash.yaml
 https://raw.githubusercontent.com/freefq/free/master/README.md
 https://raw.githubusercontent.com/MrPooyaX/SansorchiFucker/master/data.txt
-https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/config.yml
-https://raw.githubusercontent.com/learnLi/free-nodes/master/config.yml
 https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/master/subscribe/clash.yml
-https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/config.yml
-https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/config.yml
-https://raw.githubusercontent.com/learnLi/free-nodes/main/config.yml
-https://raw.githubusercontent.com/w1770946466/Auto_proxy/master/config.yaml
-https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/config.yaml
 https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/master/proxy.yaml
 https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/main/proxy.yaml
-https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml
 https://raw.githubusercontent.com/ts-sf/fly/main/README.md
 https://raw.githubusercontent.com/ts-sf/fly/master/README.md

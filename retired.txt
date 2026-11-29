@@ -32,3 +32,13 @@ https://raw.githubusercontent.com/crossxxs/ClashNode/main/TW.yaml	2026-11-28 15:
 https://raw.githubusercontent.com/aiboboxx/clashfree/main/jp.yaml	2026-11-28 15:18	HTTPError
 https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg	2026-11-28 15:18	连续3次零产出
 https://raw.githubusercontent.com/aiboboxx/clashfree/master/README.md	2026-11-29 03:38	连续3次零产出
+https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/master/mihomo.yaml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/main/mihomo.yaml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/config.yml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/learnLi/free-nodes/master/config.yml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/config.yml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/config.yml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/learnLi/free-nodes/main/config.yml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/w1770946466/Auto_proxy/master/config.yaml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/config.yaml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml	2026-11-29 03:53	连续3次零产出
