@@ -345,7 +345,7 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=6000, max_test_bandwidth=100, batch_size=1200):
+def probe(max_nodes=6000, max_test_bandwidth=25, batch_size=1200):
     """测延迟 + 抽样测带宽（分批模式）
 
     策略：
@@ -480,7 +480,7 @@ def _probe_batch(nodes, max_test_bandwidth, batch_idx=1):
                                          headers={"Content-Type": "application/json"})
             urllib.request.urlopen(req, timeout=10).read()
 
-        def measure(sec=5):
+        def measure(sec=4):
             proxy = f"http://127.0.0.1:{MIXED}"
             op = urllib.request.build_opener(
                 urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
