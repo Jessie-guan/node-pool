@@ -345,7 +345,7 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=2500, max_test_bandwidth=60):
+def probe(max_nodes=4000, max_test_bandwidth=60):
     """测延迟 + 抽样测带宽。
     max_nodes 控制单次喂给内核的节点数：太大内核加载慢（6000 会超时），
     所以改为分批处理，每批 2500 个。"""
@@ -590,7 +590,7 @@ def score(node):
     return bps * w / (1 + delay / 300.0)
 
 
-def build(max_nodes=60):
+def build(max_nodes=120):
     alive = json.load(io.open(ALIVE_JSON, encoding="utf-8")) if os.path.exists(ALIVE_JSON) else []
     if not alive:
         log("没有可用节点，使用兜底节点 + WARP")
