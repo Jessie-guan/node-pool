@@ -1,6 +1,6 @@
-# auto-generated 2026-11-29 04:33 UTC
-# available 21 nodes after cleaning
-# 22 proxies / 10 groups / 44 rules
+# auto-generated 2026-11-29 05:08 UTC
+# available 31 nodes after cleaning
+# 32 proxies / 10 groups / 44 rules
 mixed-port: 7890
 socks-port: 7891
 allow-lan: true
@@ -19,126 +19,241 @@ dns:
   - 119.29.29.29
   - 8.8.8.8
 proxies:
-- name: US-@Nexus_Panell 947M 81ms
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-- name: US- 052 715M 55ms
+- name: US- 102 540M 63ms
   type: ss
-  server: 107.151.182.253
+  server: 98.98.79.198
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: US- 025 679M 49ms
-  type: ss
-  server: 107.151.182.197
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: US- 014 578M 49ms
-  type: ss
-  server: 79.110.54.250
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: US- 161 626M 82ms
-  type: ss
-  server: 79.110.53.169
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: US- 090 499M 108ms
-  type: ss
-  server: 23.251.121.242
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 'US- | : @IRJe 439M 97ms'
-  type: ss
-  server: 108.181.88.2
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
-  udp: true
-- name: 'US-Channel id: @Confi 264M 87ms'
-  type: vless
-  server: 179.254.94.184
-  port: 443
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: www.bing.com
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-- auth: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  name: US-[ermaozi#044] 124M 136ms
-  password: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  port: 443
-  server: 23.94.78.254
-  skip-cert-verify: true
-  sni: dl2.yuanshicheng.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: US-@Nexus_Panell 108M 121ms
-  type: vless
-  server: 216.106.185.158
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: kuruish.org
-  network: tcp
-- name: US- 044 42M 29ms
+- name: US- 064 531M 93ms
   type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 129.146.77.248
-- name: US-_112906111 58M 163ms
+  tls: true
+  servername: xmfhlpy.com
+- name: US- 148 457M 51ms
+  type: ss
+  server: 200.102.179.179
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US- 149 433M 52ms
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US-US | @Raydikalx 373M 48ms
+  type: vmess
+  server: 142.202.48.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: ''
+  network: tcp
+  skip-cert-verify: true
+  udp: true
+- name: US-US_16_@Surfboard 412M 108ms
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  skip-cert-verify: true
+  udp: true
+- name: 'US- | : @IRJe 744M 197ms'
   type: vless
-  server: 103.232.94.154
+  server: 169.40.42.35
   port: 443
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: wallweb8.pages.dev
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+- name: US-13604@proxy_online 372M 40ms
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: US- 061 413M 85ms
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: CA- 22 423M 94ms
+  type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: CA-@OutlineReleasedKe 571M 101ms
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: 'CA- | : @IRJe 550M 101ms'
+  type: ss
+  server: 184.107.106.78
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: US- 111 407M 111ms
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: US-@AZARBAYJB1 662M 45ms
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: US- 051 364M 87ms
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US- 024 318M 64ms
+  type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US- @FreeAutoConfig 344M 49ms
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+  skip-cert-verify: true
+  udp: true
+- name: US- 147 266M 46ms
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 'US- | : @IRJe 490M 199ms'
+  type: vless
+  server: 169.40.42.90
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+- name: US- 127 290M 103ms
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 'US- | : @IRJe 147M 78ms'
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+- name: US- 041 78M 39ms
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+  udp: true
+- name: US- 080 72M 39ms
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+- name: CY-_112906253 138M 355ms
+  type: vless
+  server: 104.239.72.227
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: fgzb39ezu86s.ycz7syeeu3is.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/ccc0e8cd3a83
     headers:
-      Host: wallweb8.pages.dev
-- name: GB-_112906074 69M 541ms
+      Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
+- name: FR-_112906886 163M 496ms
+  type: vless
+  server: 159.60.146.82
+  port: 443
+  uuid: e98a123b-7a6f-444d-985d-ad2c389a85ec
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: flow-vault-hiizyn.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=159.60.146.82:443
+    headers:
+      Host: flow-vault-hiizyn.pages.dev
+- name: GB-_112906074 114M 352ms
   type: vless
   server: 45.12.30.196
   port: 443
@@ -152,28 +267,35 @@ proxies:
     path: /stream/PANEL_ZEUS/ccc0e8cd3a83
     headers:
       Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
-- name: US-_1129064217 68M 587ms
+- name: CA-_112906002 84M 327ms
   type: vless
-  server: 157.245.182.9
-  port: 2053
-  uuid: 50414e45-4c5f-5a45-5553-3a16f3365f2c
+  server: 92.53.190.167
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
+  servername: fgzb39ezu86s.ycz7syeeu3is.workers.dev
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3a16f3365f2c
+    path: /stream/PANEL_ZEUS/ccc0e8cd3a83fp=unsafe
     headers:
-      Host: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
-- name: US-configprxy#3 28M 56ms
-  type: ss
-  server: 45.207.207.25
+      Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
+- name: US-_112906067 105M 632ms
+  type: vless
+  server: 8.6.112.242
   port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+  uuid: 64726966-0000-4000-8000-740000000000
   udp: true
-- name: US-_1129063217 54M 1363ms
+  skip-cert-verify: true
+  tls: true
+  servername: parsa-panel-dy55x.railway1385-2a46.workers.dev
+  network: ws
+  ws-opts:
+    path: /drift?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: parsa-panel-dy55x.railway1385-2a46.workers.dev
+- name: US-_1129063217 87M 882ms
   type: vless
   server: 103.116.7.10
   port: 2053
@@ -187,21 +309,7 @@ proxies:
     path: /stream/PANEL_ZEUS/9c45f3fee7fb
     headers:
       Host: dzzxiyeku44s.mahdihonarvar5.workers.dev
-- name: 'US- | : @IRJe 12M 60ms'
-  type: vless
-  server: 199.7.140.201
-  port: 443
-  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
-    short-id: ''
-  client-fingerprint: chrome
-  network: tcp
-- name: US-_1129062533 8M 624ms
+- name: US-_1129062533 21M 387ms
   type: vless
   server: 199.181.197.99
   port: 443
@@ -215,50 +323,13 @@ proxies:
     path: /pulse
     headers:
       Host: parsa-panel-u48we.wotic15356.workers.dev
-- name: CA-@v2ray_configs_poo 11M 1382ms
-  type: vless
-  server: 104.18.151.231
-  port: 2053
-  uuid: eaf76557-2219-4799-8171-d7020adfefd0
+- name: US- @Fear_Confi 3M 397ms
+  type: ss
+  server: 15.204.247.124
+  port: 2375
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
   udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: twilight-frost-15b0.yigom67484.workers.dev
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: twilight-frost-15b0.yigom67484.workers.dev
-- name: US-@VPsave#91 0M 132ms
-  type: vless
-  server: 38.59.243.225
-  port: 4076
-  uuid: b73a8f0b-0aad-4272-bd40-bc5d0e918d38
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: aws.amazon.com
-  reality-opts:
-    public-key: MnJgQSRNwrlqHe1jPhOJBEhVCZvcLIajf7CegwtV0Fg
-    short-id: ''
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
-- name: US-@ConfigV2RayNG#41 0M 182ms
-  type: vless
-  server: 166.0.25.92
-  port: 443
-  uuid: ea240abb-cbff-4250-a7e2-81fead273be4
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: www.amazon.com
-  reality-opts:
-    public-key: sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs
-    short-id: f616956add605348
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
 - name: WARP-CF
   type: wireguard
   server: 162.159.192.9
@@ -283,27 +354,37 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - 🔯 故障转移
-  - US-@Nexus_Panell 947M 81ms
-  - US- 052 715M 55ms
-  - US- 025 679M 49ms
-  - US- 014 578M 49ms
-  - US- 161 626M 82ms
-  - US- 090 499M 108ms
-  - 'US- | : @IRJe 439M 97ms'
-  - 'US-Channel id: @Confi 264M 87ms'
-  - US-[ermaozi#044] 124M 136ms
-  - US-@Nexus_Panell 108M 121ms
-  - US- 044 42M 29ms
-  - US-_112906111 58M 163ms
-  - GB-_112906074 69M 541ms
-  - US-_1129064217 68M 587ms
-  - US-configprxy#3 28M 56ms
-  - US-_1129063217 54M 1363ms
-  - 'US- | : @IRJe 12M 60ms'
-  - US-_1129062533 8M 624ms
-  - CA-@v2ray_configs_poo 11M 1382ms
-  - US-@VPsave#91 0M 132ms
-  - US-@ConfigV2RayNG#41 0M 182ms
+  - US- 102 540M 63ms
+  - US- 064 531M 93ms
+  - US- 148 457M 51ms
+  - US- 149 433M 52ms
+  - US-US | @Raydikalx 373M 48ms
+  - US-US_16_@Surfboard 412M 108ms
+  - 'US- | : @IRJe 744M 197ms'
+  - US-13604@proxy_online 372M 40ms
+  - US- 061 413M 85ms
+  - CA- 22 423M 94ms
+  - CA-@OutlineReleasedKe 571M 101ms
+  - 'CA- | : @IRJe 550M 101ms'
+  - US- 111 407M 111ms
+  - US-@AZARBAYJB1 662M 45ms
+  - US- 051 364M 87ms
+  - US- 024 318M 64ms
+  - US- @FreeAutoConfig 344M 49ms
+  - US- 147 266M 46ms
+  - 'US- | : @IRJe 490M 199ms'
+  - US- 127 290M 103ms
+  - 'US- | : @IRJe 147M 78ms'
+  - US- 041 78M 39ms
+  - US- 080 72M 39ms
+  - CY-_112906253 138M 355ms
+  - FR-_112906886 163M 496ms
+  - GB-_112906074 114M 352ms
+  - CA-_112906002 84M 327ms
+  - US-_112906067 105M 632ms
+  - US-_1129063217 87M 882ms
+  - US-_1129062533 21M 387ms
+  - US- @Fear_Confi 3M 397ms
   - WARP-CF
   - DIRECT
 - name: ♻️ 自动选择
@@ -313,41 +394,51 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - US-@Nexus_Panell 947M 81ms
-  - US- 052 715M 55ms
-  - US- 025 679M 49ms
-  - US- 014 578M 49ms
-  - US- 161 626M 82ms
-  - US- 090 499M 108ms
-  - 'US- | : @IRJe 439M 97ms'
-  - 'US-Channel id: @Confi 264M 87ms'
-  - US-[ermaozi#044] 124M 136ms
-  - US-@Nexus_Panell 108M 121ms
-  - US- 044 42M 29ms
-  - US-_112906111 58M 163ms
-  - GB-_112906074 69M 541ms
-  - US-_1129064217 68M 587ms
-  - US-configprxy#3 28M 56ms
-  - US-_1129063217 54M 1363ms
-  - 'US- | : @IRJe 12M 60ms'
-  - US-_1129062533 8M 624ms
-  - CA-@v2ray_configs_poo 11M 1382ms
-  - US-@VPsave#91 0M 132ms
-  - US-@ConfigV2RayNG#41 0M 182ms
+  - US- 102 540M 63ms
+  - US- 064 531M 93ms
+  - US- 148 457M 51ms
+  - US- 149 433M 52ms
+  - US-US | @Raydikalx 373M 48ms
+  - US-US_16_@Surfboard 412M 108ms
+  - 'US- | : @IRJe 744M 197ms'
+  - US-13604@proxy_online 372M 40ms
+  - US- 061 413M 85ms
+  - CA- 22 423M 94ms
+  - CA-@OutlineReleasedKe 571M 101ms
+  - 'CA- | : @IRJe 550M 101ms'
+  - US- 111 407M 111ms
+  - US-@AZARBAYJB1 662M 45ms
+  - US- 051 364M 87ms
+  - US- 024 318M 64ms
+  - US- @FreeAutoConfig 344M 49ms
+  - US- 147 266M 46ms
+  - 'US- | : @IRJe 490M 199ms'
+  - US- 127 290M 103ms
+  - 'US- | : @IRJe 147M 78ms'
+  - US- 041 78M 39ms
+  - US- 080 72M 39ms
+  - CY-_112906253 138M 355ms
+  - FR-_112906886 163M 496ms
+  - GB-_112906074 114M 352ms
+  - CA-_112906002 84M 327ms
+  - US-_112906067 105M 632ms
+  - US-_1129063217 87M 882ms
+  - US-_1129062533 21M 387ms
+  - US- @Fear_Confi 3M 397ms
   - WARP-CF
 - name: 🔯 故障转移
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - US-@Nexus_Panell 947M 81ms
-  - US- 052 715M 55ms
-  - US- 025 679M 49ms
-  - US- 014 578M 49ms
-  - US- 161 626M 82ms
-  - US- 090 499M 108ms
-  - 'US- | : @IRJe 439M 97ms'
-  - 'US-Channel id: @Confi 264M 87ms'
+  - US- 102 540M 63ms
+  - US- 064 531M 93ms
+  - US- 148 457M 51ms
+  - US- 149 433M 52ms
+  - US-US | @Raydikalx 373M 48ms
+  - US-US_16_@Surfboard 412M 108ms
+  - 'US- | : @IRJe 744M 197ms'
+  - US-13604@proxy_online 372M 40ms
 - name: 🌍 国外媒体
   type: select
   proxies:

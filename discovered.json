@@ -318,5 +318,13 @@
  "https://raw.githubusercontent.com/ts-sf/fly/master/README.md": {
   "found_at": "2026-11-29 03:28",
   "nodes": 5
+ },
+ "https://raw.githubusercontent.com/15605875200-spec/abaaba/master/clash.yaml": {
+  "found_at": "2026-11-29 05:03",
+  "nodes": 348
+ },
+ "https://raw.githubusercontent.com/15605875200-spec/abaaba/main/clash.yaml": {
+  "found_at": "2026-11-29 05:03",
+  "nodes": 348
  }
 }

@@ -124,3 +124,7 @@ https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/master/proxy.yaml
 https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/main/proxy.yaml
 https://raw.githubusercontent.com/ts-sf/fly/main/README.md
 https://raw.githubusercontent.com/ts-sf/fly/master/README.md
+
+# ===== 自动发现 2026-11-29 05:03 =====
+https://raw.githubusercontent.com/15605875200-spec/abaaba/master/clash.yaml
+https://raw.githubusercontent.com/15605875200-spec/abaaba/main/clash.yaml
