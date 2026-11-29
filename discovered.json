@@ -24,31 +24,31 @@
   "nodes": 353
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 320
+  "found_at": "2026-11-29 03:28",
+  "nodes": 299
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/list.txt": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 320
+  "found_at": "2026-11-29 03:28",
+  "nodes": 299
  },
  "https://raw.githubusercontent.com/ts-sf/fly/master/v2": {
-  "found_at": "2026-11-28 14:25",
+  "found_at": "2026-11-29 03:28",
   "nodes": 201
  },
  "https://raw.githubusercontent.com/ts-sf/fly/main/v2": {
-  "found_at": "2026-11-28 14:25",
+  "found_at": "2026-11-29 03:28",
   "nodes": 201
  },
  "https://raw.githubusercontent.com/wrfree/free/master/v2": {
-  "found_at": "2026-11-28 14:25",
+  "found_at": "2026-11-29 03:28",
   "nodes": 52
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/list.yml": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 46
+  "found_at": "2026-11-29 03:28",
+  "nodes": 32
  },
  "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml": {
-  "found_at": "2026-11-28 14:25",
+  "found_at": "2026-11-29 03:28",
   "nodes": 25
  },
  "https://raw.githubusercontent.com/xiaoji235/airport-free/master/v2ray.txt": {
@@ -106,5 +106,217 @@
  "https://raw.githubusercontent.com/aiboboxx/clashfree/master/README.md": {
   "found_at": "2026-11-29 03:21",
   "nodes": 374
+ },
+ "https://raw.githubusercontent.com/share-daily/node/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 1046
+ },
+ "https://raw.githubusercontent.com/share-daily/node/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 1046
+ },
+ "https://raw.githubusercontent.com/ermaozi/get_subscribe/master/subscribe/clash.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 183
+ },
+ "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 58
+ },
+ "https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 58
+ },
+ "https://raw.githubusercontent.com/wrfree/free/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 51
+ },
+ "https://raw.githubusercontent.com/wrfree/free/main/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 51
+ },
+ "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 50
+ },
+ "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/master/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 50
+ },
+ "https://raw.githubusercontent.com/shaoyouvip/free/main/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 49
+ },
+ "https://raw.githubusercontent.com/shaoyouvip/free/master/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 49
+ },
+ "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 45
+ },
+ "https://raw.githubusercontent.com/kooker/FreeSubsCheck/master/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 45
+ },
+ "https://raw.githubusercontent.com/ember-01/Clash-Aggregator/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 44
+ },
+ "https://raw.githubusercontent.com/ember-01/Clash-Aggregator/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 44
+ },
+ "https://raw.githubusercontent.com/dalazhi/v2ray/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 41
+ },
+ "https://raw.githubusercontent.com/dalazhi/v2ray/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 41
+ },
+ "https://raw.githubusercontent.com/dalazhi/v2ray/master/nodes.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 38
+ },
+ "https://raw.githubusercontent.com/dalazhi/v2ray/main/nodes.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 38
+ },
+ "https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/master/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 28
+ },
+ "https://raw.githubusercontent.com/anaer/Sub/master/proxies.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 28
+ },
+ "https://raw.githubusercontent.com/anaer/Sub/main/proxies.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 28
+ },
+ "https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/main/mihomo.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 28
+ },
+ "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/Pawdroid/Free-servers/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/free-nodes/v2rayfree/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/aiboboxx/v2rayfree/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 20
+ },
+ "https://raw.githubusercontent.com/v2raynnodes/clashfree/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 18
+ },
+ "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 18
+ },
+ "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 18
+ },
+ "https://raw.githubusercontent.com/tglaoshiji/nodeshare/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 18
+ },
+ "https://raw.githubusercontent.com/bzfq21/proxy-singbox/master/proxies.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 17
+ },
+ "https://raw.githubusercontent.com/bzfq21/proxy-singbox/main/proxies.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 17
+ },
+ "https://raw.githubusercontent.com/andytjh/freesub/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 16
+ },
+ "https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 15
+ },
+ "https://raw.githubusercontent.com/hello-world-1989/cn-news/master/clash.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 15
+ },
+ "https://raw.githubusercontent.com/freefq/free/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 14
+ },
+ "https://raw.githubusercontent.com/MrPooyaX/SansorchiFucker/master/data.txt": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 13
+ },
+ "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/config.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/learnLi/free-nodes/master/config.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/master/subscribe/clash.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/config.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/config.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/learnLi/free-nodes/main/config.yml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 10
+ },
+ "https://raw.githubusercontent.com/w1770946466/Auto_proxy/master/config.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 9
+ },
+ "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/config.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 9
+ },
+ "https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/master/proxy.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 8
+ },
+ "https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/main/proxy.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 8
+ },
+ "https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 6
+ },
+ "https://raw.githubusercontent.com/ts-sf/fly/main/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 5
+ },
+ "https://raw.githubusercontent.com/ts-sf/fly/master/README.md": {
+  "found_at": "2026-11-29 03:28",
+  "nodes": 5
  }
 }
