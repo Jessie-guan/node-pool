@@ -155,10 +155,39 @@ def clean_node(node):
     if t == "trojan" and not n.get("password"):
         return None
 
-    # 5. reality 必须有 public-key
+    # 5. reality 校验（public-key + short-id 格式）
     ro = n.get("reality-opts")
-    if ro and not ro.get("public-key"):
-        n.pop("reality-opts", None)
+    if ro:
+        # 5.1 public-key 必须存在
+        if not ro.get("public-key"):
+            n.pop("reality-opts", None)
+        else:
+            # 5.2 short-id 必须存在且合法（缺失/None 也会让内核 fatal）
+            sid = ro.get("short-id")
+            sid_s = "" if sid is None else str(sid).strip()
+
+            valid = True
+            if sid_s:
+                valid_hex = all(c in "0123456789abcdefABCDEF" for c in sid_s)
+                even_len = (len(sid_s) % 2 == 0)
+                len_ok = 2 <= len(sid_s) <= 16
+                if not (valid_hex and even_len and len_ok):
+                    valid = False
+
+            if valid:
+                # 合法：保留原值（缺失时补空串）
+                ro["short-id"] = sid_s
+            else:
+                # 不合法：整个 reality-opts 删掉（节点降级成普通 TLS，仍然能用）
+                n.pop("reality-opts", None)
+            # 5.3 server-name 必须存在（REALITY 必需）
+            if not ro.get("server-name") and not n.get("servername"):
+                # 有些节点把它们放在外层
+                sn = n.get("servername") or n.get("server-name") or n.get("sni")
+                if sn:
+                    ro["server-name"] = sn
+                else:
+                    n.pop("reality-opts", None)
 
     # 6. 去掉 None 值（YAML 里 null 可能让内核困惑）
     n = {k: v for k, v in n.items() if v is not None}
