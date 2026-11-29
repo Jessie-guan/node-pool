@@ -32,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           echo "=== 全网搜索新源 ==="
-          python discover.py --limit 20 || echo "发现失败，继续用现有源"
+          python discover.py --limit 300 || echo "发现失败，继续用现有源"
 
       - name: 采集节点（全网订阅源）
         run: python run.py collect
