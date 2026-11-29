@@ -364,7 +364,7 @@ def probe(max_nodes=6000, max_test_bandwidth=25, batch_size=1200):
     try:
         import tcpscreen
         pool = tcpscreen.prescreen(
-            all_nodes, timeout=2.0, concurrency=1500,
+            all_nodes, timeout=6.0, concurrency=1500,
             top_n=max_nodes, log=log)
         if not pool:
             log("TCP 预筛后无可用节点，回退到原逻辑")
