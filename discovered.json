@@ -1,27 +1,27 @@
 {
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/sub/sub_merge_base64.txt": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 4422
+  "found_at": "2026-11-29 03:21",
+  "nodes": 4334
  },
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/sub/sub_merge.txt": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 4422
+  "found_at": "2026-11-29 03:21",
+  "nodes": 4334
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 4422
+  "found_at": "2026-11-29 03:21",
+  "nodes": 4334
  },
  "https://raw.githubusercontent.com/anaer/Sub/master/clash.yaml": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 2101
+  "found_at": "2026-11-29 03:21",
+  "nodes": 1801
  },
  "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 400
+  "found_at": "2026-11-29 03:21",
+  "nodes": 353
  },
  "https://raw.githubusercontent.com/yy1588133/proxy-pool/master/clash.yaml": {
-  "found_at": "2026-11-28 14:25",
-  "nodes": 400
+  "found_at": "2026-11-29 03:21",
+  "nodes": 353
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt": {
   "found_at": "2026-11-28 14:25",
@@ -50,5 +50,61 @@
  "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml": {
   "found_at": "2026-11-28 14:25",
   "nodes": 25
+ },
+ "https://raw.githubusercontent.com/xiaoji235/airport-free/master/v2ray.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 6824
+ },
+ "https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 6824
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 5662
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/vless.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 5662
+ },
+ "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/master/sub.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 5004
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 1919
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/ss.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 1919
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/vmess.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 633
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vmess.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 633
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 533
+ },
+ "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/trojan.txt": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 533
+ },
+ "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/README.md": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 398
+ },
+ "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/README.md": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 398
+ },
+ "https://raw.githubusercontent.com/aiboboxx/clashfree/master/README.md": {
+  "found_at": "2026-11-29 03:21",
+  "nodes": 374
  }
 }
