@@ -258,7 +258,7 @@ async def screen(nodes, timeout=2.0, concurrency=1000, log=None):
             log(f"  TCP 预筛 {done[0]}/{total}  通过 {len(results)}")
 
     await asyncio.gather(*[worker(n) for n in nodes])
-    results.sort(key=lambda x: x[0])     # 按握手耗时升序
+    # 不排序！保持原采集顺序，保证源多样性（排序会让同一机房的节点垄断名额）
     return results
 
 
@@ -273,9 +273,11 @@ def prescreen(nodes, timeout=2.0, concurrency=1000, top_n=None, log=print):
     elapsed = time.time() - t0
 
     if top_n and len(pairs) > top_n:
-        picked = pairs[:top_n]
-        log(f"TCP 预筛完成：{len(nodes)} → 能连 {len(pairs)} → 取最快 {len(picked)} "
-            f"（{elapsed:.0f}s，最快 {pairs[0][0]*1000:.0f}ms，第 {top_n} 名 {picked[-1][0]*1000:.0f}ms）")
+        # 均匀采样：保证覆盖所有源，避免同一机房垄断
+        step = len(pairs) / top_n
+        picked = [pairs[int(i * step)] for i in range(top_n)]
+        log(f"TCP 预筛完成：{len(nodes)} → 能连 {len(pairs)} → 均匀采样 {len(picked)} 个"
+            f"（{elapsed:.0f}s，保持源多样性）")
         cleaned = [c for c in (clean_node(n) for _, n in picked) if c]
         if len(cleaned) < len(picked):
             log(f"  配置清洗：{len(picked)} → {len(cleaned)}（去掉 {len(picked)-len(cleaned)} 个不合法）")
