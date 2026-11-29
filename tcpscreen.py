@@ -118,6 +118,55 @@ def is_bad_protocol(node):
     return t in BAD_PROTOCOLS
 
 
+# ============ 节点配置清洗（mihomo 不支持某些字段值，会导致内核 fatal 退出）============
+
+# mihomo 支持的 vless flow 类型
+GOOD_FLOWS = {"xtls-rprx-vision", ""}
+
+# 已知会让内核崩的字段值
+BAD_FLOW_VALUES = {
+    "xtls-rprx-direct", "xtls-rprx-direct-udp443",
+    "xtls-rprx-origin", "xtls-rprx-origin-udp443",
+    "xtls-rprx-splice", "xtls-rprx-splice-udp443",
+}
+
+
+def clean_node(node):
+    """清洗单个节点配置，返回清洗后的副本或 None（不可用）"""
+    n = dict(node)
+
+    # 1. 修 flow
+    flow = str(n.get("flow", "") or "").strip()
+    if flow in BAD_FLOW_VALUES:
+        n.pop("flow", None)          # 直接删掉，节点还能用
+    elif flow and flow not in GOOD_FLOWS and flow.startswith("xtls-rprx"):
+        n.pop("flow", None)
+
+    # 2. vless/vmess 必须要有 uuid
+    t = str(n.get("type", "")).lower()
+    if t in ("vless", "vmess") and not n.get("uuid"):
+        return None
+
+    # 3. ss 必须要有 cipher
+    if t == "ss" and not n.get("cipher"):
+        return None
+
+    # 4. trojan 必须要有 password
+    if t == "trojan" and not n.get("password"):
+        return None
+
+    # 5. reality 必须有 public-key
+    ro = n.get("reality-opts")
+    if ro and not ro.get("public-key"):
+        n.pop("reality-opts", None)
+
+    # 6. 去掉 None 值（YAML 里 null 可能让内核困惑）
+    n = {k: v for k, v in n.items() if v is not None}
+
+    return n
+
+
+
 def get_endpoint(node):
     """从节点配置里提取 (host, port)"""
     server = node.get("server")
@@ -198,11 +247,17 @@ def prescreen(nodes, timeout=2.0, concurrency=1000, top_n=None, log=print):
         picked = pairs[:top_n]
         log(f"TCP 预筛完成：{len(nodes)} → 能连 {len(pairs)} → 取最快 {len(picked)} "
             f"（{elapsed:.0f}s，最快 {pairs[0][0]*1000:.0f}ms，第 {top_n} 名 {picked[-1][0]*1000:.0f}ms）")
-        return [n for _, n in picked]
+        cleaned = [c for c in (clean_node(n) for _, n in picked) if c]
+        if len(cleaned) < len(picked):
+            log(f"  配置清洗：{len(picked)} → {len(cleaned)}（去掉 {len(picked)-len(cleaned)} 个不合法）")
+        return cleaned
 
     log(f"TCP 预筛完成：{len(nodes)} → 能连 {len(pairs)} 个"
         f"（{elapsed:.0f}s，通过率 {len(pairs)/max(1,len(nodes))*100:.1f}%）")
-    return [n for _, n in pairs]
+    cleaned = [c for c in (clean_node(n) for _, n in pairs) if c]
+    if len(cleaned) < len(pairs):
+        log(f"  配置清洗：{len(pairs)} → {len(cleaned)}（去掉 {len(pairs)-len(cleaned)} 个不合法）")
+    return cleaned
 
 
 if __name__ == "__main__":
