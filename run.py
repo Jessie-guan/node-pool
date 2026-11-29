@@ -345,28 +345,65 @@ def _wait_api(sec=180):
     return False
 
 
-def probe(max_nodes=2500, max_test_bandwidth=100):
-    """测延迟 + 抽样测带宽。
-    max_nodes 控制单次喂给内核的节点数：太大内核加载慢（6000 会超时），
-    所以改为分批处理，每批 2500 个。"""
+def probe(max_nodes=6000, max_test_bandwidth=100, batch_size=1200):
+    """测延迟 + 抽样测带宽（分批模式）
+
+    策略：
+      1. TCP 预筛：23903 → 能连的（约 1500）→ 按握手速度排序
+      2. 分批喂给内核：每批 batch_size 个（1200 以内内核稳定）
+      3. 合并所有批次结果
+
+    为什么分批：
+      内核一次加载超过 2500 个会崩（实测），但 1200 个 85ms 就能加载。
+      分批后能测的节点数从 1200 提升到 max_nodes。
+    """
     all_nodes = json.load(io.open(POOL_JSON, encoding="utf-8"))
     log(f"池中共 {len(all_nodes)} 个节点")
 
-    # ---- TCP 预筛：先筛掉服务器都连不上的，再按握手速度取前 N ----
+    # ---- TCP 预筛 ----
     try:
         import tcpscreen
-        nodes = tcpscreen.prescreen(
+        pool = tcpscreen.prescreen(
             all_nodes, timeout=2.0, concurrency=1500,
             top_n=max_nodes, log=log)
-        if not nodes:
+        if not pool:
             log("TCP 预筛后无可用节点，回退到原逻辑")
-            nodes = all_nodes[:max_nodes]
+            pool = all_nodes[:max_nodes]
     except Exception as e:
         log(f"TCP 预筛失败（{type(e).__name__}: {e}），回退到原逻辑")
-        nodes = all_nodes[:max_nodes]
+        pool = all_nodes[:max_nodes]
 
-    log(f"交给内核精测：{len(nodes)} 个")
-    names = [n["name"] for n in nodes]
+    log(f"预筛后共 {len(pool)} 个待测")
+
+    # ---- 分批 ----
+    batches = [pool[i:i + batch_size] for i in range(0, len(pool), batch_size)]
+    log(f"分 {len(batches)} 批，每批最多 {batch_size} 个")
+
+    all_alive = []
+    for bi, batch in enumerate(batches, 1):
+        log(f"\n{'='*50}")
+        log(f"第 {bi}/{len(batches)} 批：{len(batch)} 个节点")
+        alive = _probe_batch(batch, max_test_bandwidth, bi)
+        all_alive.extend(alive)
+        log(f"第 {bi} 批完成：通过 {len(alive)} 个，累计 {len(all_alive)} 个")
+
+    # 去重（同名只留带宽最高的）
+    seen = {}
+    for n in all_alive:
+        k = n["name"]
+        if k not in seen or n.get("_bps", 0) > seen[k].get("_bps", 0):
+            seen[k] = n
+    final = sorted(seen.values(), key=lambda x: -x.get("_bps", 0))
+
+    log(f"\n{'='*50}")
+    log(f"全部批次完成：{len(all_alive)} 个 → 去重后 {len(final)} 个")
+    return final
+
+
+def _probe_batch(nodes, max_test_bandwidth, batch_idx=1):
+    """单批测速（内核一次只装这一批）"""
+    if not nodes:
+        return []
 
     os.makedirs(WORK, exist_ok=True)
     cfg = {
@@ -378,24 +415,25 @@ def probe(max_nodes=2500, max_test_bandwidth=100):
                           "proxies": [n["name"] for n in nodes] + ["DIRECT"]}],
         "rules": ["MATCH,ALL"],
     }
-    cfg_path = os.path.join(WORK, "test.yaml")
+    cfg_path = os.path.join(WORK, f"test_{batch_idx}.yaml")
     io.open(cfg_path, "w", encoding="utf-8").write(
         yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False,
                        default_flow_style=False, width=100000))
 
     exe = get_mihomo()
-    log("启动内核...")
+    log(f"  启动内核（第 {batch_idx} 批）...")
     proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         if not _wait_api():
-            raise RuntimeError("内核 API 未就绪")
+            log("  内核 API 未就绪，跳过本批")
+            return []
 
         d = _api("/proxies")["proxies"]
         skip = {"Selector", "URLTest", "Fallback", "LoadBalance", "Direct",
                 "Reject", "Compatible", "Pass", "RejectDrop", "PassRule"}
         targets = [k for k, v in d.items() if v.get("type") not in skip]
-        log(f"开始测延迟：{len(targets)} 个")
+        log(f"  内核加载 {len(targets)} 个")
 
         results, lock = {}, threading.Lock()
         q = queue.Queue()
@@ -420,8 +458,6 @@ def probe(max_nodes=2500, max_test_bandwidth=100):
                     done[0] += 1
                     if dl and dl > 0:
                         results[n] = dl
-                    if done[0] % 400 == 0:
-                        log(f"  进度 {done[0]}/{len(targets)}  通过 {len(results)}")
 
         ths = [threading.Thread(target=worker, daemon=True) for _ in range(200)]
         t0 = time.time()
@@ -429,12 +465,14 @@ def probe(max_nodes=2500, max_test_bandwidth=100):
             t.start()
         for t in ths:
             t.join()
-        log(f"延迟测试完成 {time.time()-t0:.0f}s，通过 {len(results)} 个")
+        log(f"  延迟测试 {time.time()-t0:.0f}s，通过 {len(results)} 个")
+
+        if not results:
+            return []
 
         # 抽样测带宽
         byname = {n["name"]: n for n in nodes}
         order = sorted(results.items(), key=lambda x: x[1])[:max_test_bandwidth]
-        log(f"抽样测带宽：{len(order)} 个")
 
         def switch(name):
             body = json.dumps({"name": name}).encode()
@@ -468,61 +506,24 @@ def probe(max_nodes=2500, max_test_bandwidth=100):
                 bps = measure()
             except Exception:
                 bps = 0
-            if bps > 8000:  # >8KB/s 就算能用（放宽）
+            if bps > 8000:
                 px = dict(byname[name])
                 px["_delay"] = dl
                 px["_bps"] = int(bps)
                 alive.append(px)
-                log(f"  ✅ {bps*8/1048576:6.2f} Mbps  {dl:>4d}ms  {name[:44]}")
-            else:
-                log(f"  ❌ {bps*8/1048576:6.2f} Mbps  {dl:>4d}ms  {name[:44]}")
+                log(f"    OK {bps*8/1048576:6.2f} Mbps  {dl:>4d}ms  {name[:40]}")
 
-        # ---- 用 IP 地理位置纠正地区（节点名不可靠）----
-        if alive:
-            log("\n查询节点 IP 归属地...")
-            geo = geo_lookup([n.get("server") for n in alive])
-            fixed = 0
-            for n in alive:
-                cc = geo.get(n.get("server"))
-                guess = region_of(n)
-                if cc and cc != "??":
-                    n["_region"] = cc
-                    if guess != cc:
-                        fixed += 1
-                else:
-                    n["_region"] = guess
-            log(f"  地理修正 {fixed}/{len(alive)} 个")
-            dist = collections.Counter(n["_region"] for n in alive)
-            log(f"  真实地区分布: {dict(dist.most_common())}")
-
-            # 亚洲节点优先（从国内访问回程线路好 5-10 倍）
-            asia = [n for n in alive if n["_region"] in ASIA_CODES]
-            log(f"  亚洲节点: {len(asia)} 个")
-            if asia:
-                log("  亚洲节点明细:")
-                for n in sorted(asia, key=lambda x: -x["_bps"])[:8]:
-                    log(f"    {n['_region']} {n['_bps']*8/1048576:6.1f}M "
-                        f"{n['_delay']:>4d}ms  {n['name'][:36]}")
-
-        # 综合评分排序：带宽 × 地区权重 ÷ 延迟惩罚
-        for n in alive:
-            n["_score"] = round(score(n), 4)
-        alive.sort(key=lambda x: -x["_score"])
-
-        json.dump(alive, io.open(ALIVE_JSON, "w", encoding="utf-8"), ensure_ascii=False)
-        log(f"\n可上机节点：{len(alive)} / {len(nodes)}")
-        log("按综合评分排序（亚洲优先）:")
-        for n in alive[:10]:
-            log(f"  {n['_score']:7.3f}  {n['_region']:3s}  "
-                f"{n['_bps']*8/1048576:6.1f}M  {n['_delay']:>4d}ms  {n['name'][:32]}")
         return alive
-    finally:
-        proc.terminate()
-        try:
-            proc.wait(timeout=10)
-        except Exception:
-            proc.kill()
 
+    finally:
+        try:
+            proc.terminate()
+            proc.wait(timeout=5)
+        except Exception:
+            try:
+                proc.kill()
+            except Exception:
+                pass
 
 # ----------------------------------------------------------------------------
 # 3. 生成配置
