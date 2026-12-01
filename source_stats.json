@@ -2,185 +2,185 @@
  "https://leidahub.top/clash.yaml": {
   "last_count": 496,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 10416,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 10912,
   "zero_streak": 0
  },
  "https://leidahub.top/v2ray.txt": {
-  "last_count": 497,
+  "last_count": 495,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 10421,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 10916,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/All_Configs_base64_Sub.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/15605875200-spec/abaaba/main/clash.yaml": {
   "last_count": 800,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 9,
-  "total_nodes": 7200,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 10,
+  "total_nodes": 8000,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/15605875200-spec/abaaba/master/clash.yaml": {
   "last_count": 800,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 9,
-  "total_nodes": 7200,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 10,
+  "total_nodes": 8000,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt": {
-  "last_count": 5137,
+  "last_count": 5186,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 105479,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 110665,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/master/sub.txt": {
-  "last_count": 5137,
+  "last_count": 5186,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 80268,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 85454,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/trojan.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vmess.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Flik6/getNode/main/v2ray.txt": {
   "last_count": 0,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg": {
   "last_count": 0,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/all": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": {
-  "last_count": 19766,
+  "last_count": 19827,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 413658,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 433485,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vmess": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/MrPooyaX/SansorchiFucker/main/data.txt": {
   "last_count": 13,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 273,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 286,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/MrPooyaX/SansorchiFucker/master/data.txt": {
   "last_count": 13,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 195,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 208,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md": {
-  "last_count": 11,
+  "last_count": 14,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 272,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 286,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": {
-  "last_count": 11,
+  "last_count": 14,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 343,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 357,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Pawdroid/Free-servers/master/README.md": {
-  "last_count": 11,
+  "last_count": 14,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 272,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 286,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml": {
-  "last_count": 47,
+  "last_count": 53,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 744,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 797,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/clash.yaml": {
-  "last_count": 47,
+  "last_count": 53,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 744,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 797,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/XVSVTsama/XVSVT-Clash-Config/main/mihomo.yaml": {
@@ -202,26 +202,26 @@
  "https://raw.githubusercontent.com/ZywChannel/free/main/sub": {
   "last_count": 232,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 4872,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 5104,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/aiboboxx/clashfree/main/clash.yml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/aiboboxx/clashfree/main/jp.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/aiboboxx/clashfree/master/README.md": {
   "last_count": 0,
@@ -234,177 +234,177 @@
  "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/README.md": {
   "last_count": 20,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 295,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 315,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2ray": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/aiboboxx/v2rayfree/master/README.md": {
   "last_count": 20,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 295,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 315,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml": {
-  "last_count": 2118,
+  "last_count": 2117,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 39882,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 41999,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/anaer/Sub/main/proxies.yaml": {
-  "last_count": 28,
+  "last_count": 37,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 420,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 457,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/anaer/Sub/master/clash.yaml": {
-  "last_count": 2118,
+  "last_count": 2117,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 39882,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 41999,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/anaer/Sub/master/proxies.yaml": {
-  "last_count": 28,
+  "last_count": 37,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 420,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 457,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/andytjh/freesub/master/clash.yaml": {
   "last_count": 60,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 900,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 960,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml": {
   "last_count": 24,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 469,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 493,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": {
-  "last_count": 8663,
+  "last_count": 8661,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 183659,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 192320,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt": {
-  "last_count": 1943,
+  "last_count": 1940,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 30606,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 32546,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt": {
   "last_count": 468,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 8289,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 8757,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt": {
-  "last_count": 5610,
+  "last_count": 5609,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 90370,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 95979,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vmess.txt": {
-  "last_count": 587,
+  "last_count": 589,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 9508,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 10097,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/ss.txt": {
-  "last_count": 1943,
+  "last_count": 1940,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 30606,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 32546,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/trojan.txt": {
   "last_count": 468,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 8289,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 8757,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/vless.txt": {
-  "last_count": 5610,
+  "last_count": 5609,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 90370,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 95979,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Config/master/Splitted-By-Protocol/vmess.txt": {
-  "last_count": 587,
+  "last_count": 589,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 9508,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 10097,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/All_Configs_base64_Sub.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/bzfq21/proxy-singbox/main/proxies.yaml": {
   "last_count": 16,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 240,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 256,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/bzfq21/proxy-singbox/master/proxies.yaml": {
   "last_count": 16,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 240,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 256,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/config.yml": {
@@ -418,17 +418,17 @@
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/list.txt": {
   "last_count": 300,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 6067,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 6367,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/main/list.yml": {
   "last_count": 99,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 1986,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 2085,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/config.yml": {
@@ -442,217 +442,217 @@
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt": {
   "last_count": 300,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 6067,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 6367,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml": {
   "last_count": 99,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 2081,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 2180,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/crossxxs/ClashNode/main/HK.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/crossxxs/ClashNode/main/JP.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/crossxxs/ClashNode/main/JPN.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/crossxxs/ClashNode/main/SG.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/crossxxs/ClashNode/main/TW.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/dalazhi/v2ray/main/clash.yaml": {
   "last_count": 28,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 420,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 448,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/dalazhi/v2ray/main/nodes.yaml": {
   "last_count": 68,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 1020,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 1088,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/dalazhi/v2ray/master/clash.yaml": {
   "last_count": 28,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 420,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 448,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/dalazhi/v2ray/master/nodes.yaml": {
   "last_count": 68,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 1020,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 1088,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ember-01/Clash-Aggregator/main/clash.yaml": {
-  "last_count": 260,
+  "last_count": 300,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 4016,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 4316,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ember-01/Clash-Aggregator/master/clash.yaml": {
-  "last_count": 260,
+  "last_count": 300,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 4016,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 4316,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml": {
-  "last_count": 374,
+  "last_count": 365,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 7555,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 7920,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ermaozi/get_subscribe/master/subscribe/clash.yml": {
-  "last_count": 374,
+  "last_count": 365,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 5460,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 5825,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml": {
-  "last_count": 10,
+  "last_count": 26,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 392,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 418,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/master/subscribe/clash.yml": {
-  "last_count": 10,
+  "last_count": 26,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 284,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 310,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/README.md": {
   "last_count": 20,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 295,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 315,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v2": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/free-nodes/v2rayfree/master/README.md": {
   "last_count": 20,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 295,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 315,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/freefq/free/master/README.md": {
   "last_count": 14,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 210,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 224,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/freefq/free/master/v2": {
   "last_count": 14,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 294,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 308,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash.yaml": {
   "last_count": 2,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 30,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 32,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/hello-world-1989/cn-news/master/clash.yaml": {
   "last_count": 2,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 30,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 32,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/hkfires/Free-Nodes/main/hkfires.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml": {
-  "last_count": 4,
+  "last_count": 53,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 607,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 660,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/kooker/FreeSubsCheck/master/mihomo.yaml": {
-  "last_count": 4,
+  "last_count": 53,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 607,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 660,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml": {
@@ -682,129 +682,129 @@
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.yml": {
   "last_count": 201,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 4221,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 4422,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/README.md": {
-  "last_count": 397,
+  "last_count": 398,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 6365,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 6763,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/sub/sub_merge.txt": {
-  "last_count": 4369,
+  "last_count": 4380,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 91378,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 95758,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/sub/sub_merge_base64.txt": {
-  "last_count": 4369,
+  "last_count": 4380,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 91378,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 95758,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml": {
   "last_count": 201,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 4221,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 4422,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/README.md": {
-  "last_count": 397,
+  "last_count": 398,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 6365,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 6763,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": {
-  "last_count": 4369,
+  "last_count": 4380,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 91378,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 95758,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt": {
-  "last_count": 4369,
+  "last_count": 4380,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 91378,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 95758,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_yaml.yml": {
-  "last_count": 4465,
+  "last_count": 4468,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 93023,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 97491,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mermeroo/V2RAY-and-Clash/main/clash.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/mfuu/v2ray/master/clash.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/mianfeifq/share/main/data2024101.txt": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/main/proxy.yaml": {
-  "last_count": 8,
+  "last_count": 9,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 124,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 133,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/master/proxy.yaml": {
-  "last_count": 8,
+  "last_count": 9,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 124,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 133,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/main/mihomo.yaml": {
   "last_count": 90,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 1350,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 1440,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/oversizexl/FreeSubsCheck/master/mihomo.yaml": {
   "last_count": 90,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 1350,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 1440,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/config.yml": {
@@ -818,193 +818,193 @@
  "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt": {
   "last_count": 303,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 6457,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 6760,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml": {
-  "last_count": 99,
+  "last_count": 93,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 2104,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 2197,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash": {
-  "last_count": 19,
+  "last_count": 20,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 399,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 419,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/shaoyouvip/free/main/mihomo.yaml": {
-  "last_count": 2,
+  "last_count": 55,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 548,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 603,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/shaoyouvip/free/master/mihomo.yaml": {
-  "last_count": 2,
+  "last_count": 55,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 548,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 603,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/share-daily/node/main/clash.yaml": {
-  "last_count": 1029,
+  "last_count": 1113,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15739,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16852,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/share-daily/node/master/clash.yaml": {
-  "last_count": 1029,
+  "last_count": 1113,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15739,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16852,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/hysteria2": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/ss": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/trojan": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vless": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vmess": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/clash.yaml": {
   "last_count": 1,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/tglaoshiji/nodeshare/master/clash.yaml": {
   "last_count": 1,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ts-sf/fly/main/README.md": {
   "last_count": 5,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 75,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 80,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ts-sf/fly/main/clash": {
   "last_count": 200,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 4200,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 4400,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ts-sf/fly/main/v2": {
   "last_count": 201,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 4020,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 4221,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ts-sf/fly/master/README.md": {
   "last_count": 5,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 75,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 80,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/ts-sf/fly/master/v2": {
   "last_count": 201,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 4020,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 4221,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml": {
   "last_count": 1,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/v2raynnodes/clashfree/master/clash.yaml": {
   "last_count": 1,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 15,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 16,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/vveg26/chromego_merge/main/sub/merged_proxies_new.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/vveg26/get_proxy/main/dist/clash.config.yaml": {
   "last_count": 0,
   "last_error": "HTTPError",
-  "last_seen": "2026-11-30 14:56",
-  "runs": 19,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 20,
   "total_nodes": 0,
-  "zero_streak": 19
+  "zero_streak": 20
  },
  "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num": {
   "last_count": 554,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 11634,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 12188,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/config.yaml": {
@@ -1026,73 +1026,73 @@
  "https://raw.githubusercontent.com/wrfree/free/main/README.md": {
   "last_count": 51,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 765,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 816,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/wrfree/free/main/v2": {
   "last_count": 51,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 1071,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 1122,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/wrfree/free/master/README.md": {
   "last_count": 51,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 15,
-  "total_nodes": 765,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 16,
+  "total_nodes": 816,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/wrfree/free/master/v2": {
   "last_count": 51,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 20,
-  "total_nodes": 1020,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 21,
+  "total_nodes": 1071,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray.txt": {
   "last_count": 6734,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 107744,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 114478,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/xiaoji235/airport-free/master/v2ray.txt": {
   "last_count": 6734,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 16,
-  "total_nodes": 107744,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 17,
+  "total_nodes": 114478,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml": {
-  "last_count": 666,
+  "last_count": 673,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 16081,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 16754,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/yy1588133/proxy-pool/master/clash.yaml": {
-  "last_count": 666,
+  "last_count": 673,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 16081,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 16754,
   "zero_streak": 0
  },
  "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml": {
   "last_count": 27,
   "last_error": null,
-  "last_seen": "2026-11-30 14:56",
-  "runs": 21,
-  "total_nodes": 567,
+  "last_seen": "2026-12-01 05:35",
+  "runs": 22,
+  "total_nodes": 594,
   "zero_streak": 0
  }
 }
