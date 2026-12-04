@@ -3,7 +3,10 @@ name: daily-node-refresh
 # 每小时整点清洗节点池；每天 0 点额外跑一次「发现新源」
 on:
   schedule:
+    # 多个时间点提高触发概率（GitHub 免费账户会跳过部分 schedule）
     - cron: "0 * * * *"
+    - cron: "20 * * * *"
+    - cron: "40 * * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -27,7 +30,7 @@ jobs:
         run: pip install pyyaml
 
       - name: 发现新源（每天 0 点 / 手动触发）
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 0 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
