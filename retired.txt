@@ -42,3 +42,4 @@ https://raw.githubusercontent.com/learnLi/free-nodes/main/config.yml	2026-11-29 
 https://raw.githubusercontent.com/w1770946466/Auto_proxy/master/config.yaml	2026-11-29 03:53	连续3次零产出
 https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/config.yaml	2026-11-29 03:53	连续3次零产出
 https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml	2026-11-29 03:53	连续3次零产出
+https://raw.githubusercontent.com/aiboboxx/clashfree/main/README.md	2026-12-04 15:07	连续3次零产出
