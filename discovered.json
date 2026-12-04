@@ -346,5 +346,13 @@
  "https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/v2ray": {
   "found_at": "2026-12-04 06:09",
   "nodes": 5
+ },
+ "https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/master/config.yaml": {
+  "found_at": "2026-12-04 21:52",
+  "nodes": 9
+ },
+ "https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml": {
+  "found_at": "2026-12-04 21:52",
+  "nodes": 9
  }
 }
