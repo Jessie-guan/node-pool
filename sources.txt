@@ -128,3 +128,10 @@ https://raw.githubusercontent.com/ts-sf/fly/master/README.md
 # ===== 自动发现 2026-11-29 05:03 =====
 https://raw.githubusercontent.com/15605875200-spec/abaaba/master/clash.yaml
 https://raw.githubusercontent.com/15605875200-spec/abaaba/main/clash.yaml
+
+# ===== 自动发现 2026-12-04 06:09 =====
+https://raw.githubusercontent.com/aiboboxx/clashfree/main/README.md
+https://raw.githubusercontent.com/5kind/clash-config/master/config.yaml
+https://raw.githubusercontent.com/5kind/clash-config/main/config.yaml
+https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray
+https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/v2ray
