@@ -354,5 +354,13 @@
  "https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml": {
   "found_at": "2026-12-04 21:52",
   "nodes": 9
+ },
+ "https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/master/config.yaml": {
+  "found_at": "2026-12-05 13:00",
+  "nodes": 8
+ },
+ "https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/main/config.yaml": {
+  "found_at": "2026-12-05 13:00",
+  "nodes": 8
  }
 }
