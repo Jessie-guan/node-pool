@@ -362,5 +362,9 @@
  "https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/main/config.yaml": {
   "found_at": "2026-12-05 13:00",
   "nodes": 8
+ },
+ "https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml": {
+  "found_at": "2026-12-05 21:16",
+  "nodes": 33
  }
 }

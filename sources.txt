@@ -130,11 +130,6 @@ https://raw.githubusercontent.com/5kind/clash-config/master/config.yaml
 https://raw.githubusercontent.com/5kind/clash-config/main/config.yaml
 https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray
 https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/v2ray
-
-# ===== 自动发现 2026-12-04 21:52 =====
 https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/master/config.yaml
 https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml
-
-# ===== 自动发现 2026-12-05 13:00 =====
-https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/master/config.yaml
-https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/main/config.yaml
+https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml
