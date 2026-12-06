@@ -366,5 +366,13 @@
  "https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml": {
   "found_at": "2026-12-05 21:16",
   "nodes": 33
+ },
+ "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/master/clash.yaml": {
+  "found_at": "2026-12-06 04:04",
+  "nodes": 30
+ },
+ "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml": {
+  "found_at": "2026-12-06 04:04",
+  "nodes": 30
  }
 }
