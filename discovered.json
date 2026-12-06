@@ -374,5 +374,13 @@
  "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml": {
   "found_at": "2026-12-06 04:04",
   "nodes": 30
+ },
+ "https://raw.githubusercontent.com/cmontage/proxyrules-cm/main/clash.yaml": {
+  "found_at": "2026-12-06 11:44",
+  "nodes": 12
+ },
+ "https://raw.githubusercontent.com/cmontage/proxyrules-cm/master/clash.yaml": {
+  "found_at": "2026-12-06 11:44",
+  "nodes": 12
  }
 }
