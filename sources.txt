@@ -133,11 +133,5 @@ https://raw.githubusercontent.com/Ruk1ng001/freeSub/master/v2ray
 https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/master/config.yaml
 https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml
 https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml
-
-# ===== 自动发现 2026-12-06 04:04 =====
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/master/clash.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml
-
-# ===== 自动发现 2026-12-06 11:44 =====
-https://raw.githubusercontent.com/cmontage/proxyrules-cm/main/clash.yaml
-https://raw.githubusercontent.com/cmontage/proxyrules-cm/master/clash.yaml

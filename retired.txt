@@ -45,3 +45,5 @@ https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml	2026-11-29 
 https://raw.githubusercontent.com/aiboboxx/clashfree/main/README.md	2026-12-04 15:07	连续3次零产出
 https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/master/config.yaml	2026-12-05 21:16	连续3次零产出
 https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/main/config.yaml	2026-12-05 21:16	连续3次零产出
+https://raw.githubusercontent.com/cmontage/proxyrules-cm/main/clash.yaml	2026-12-06 13:46	连续3次零产出
+https://raw.githubusercontent.com/cmontage/proxyrules-cm/master/clash.yaml	2026-12-06 13:46	连续3次零产出
