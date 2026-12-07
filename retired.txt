@@ -47,3 +47,5 @@ https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/master/conf
 https://raw.githubusercontent.com/clashvpnss/clash-config-guide-2026/main/config.yaml	2026-12-05 21:16	连续3次零产出
 https://raw.githubusercontent.com/cmontage/proxyrules-cm/main/clash.yaml	2026-12-06 13:46	连续3次零产出
 https://raw.githubusercontent.com/cmontage/proxyrules-cm/master/clash.yaml	2026-12-06 13:46	连续3次零产出
+https://raw.githubusercontent.com/v2raynnodes/clashfree/master/clash.yaml	2026-12-07 15:47	连续3次零产出
+https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml	2026-12-07 15:47	连续3次零产出

@@ -108,8 +108,6 @@ https://raw.githubusercontent.com/Pawdroid/Free-servers/master/README.md
 https://raw.githubusercontent.com/free-nodes/v2rayfree/master/README.md
 https://raw.githubusercontent.com/free-nodes/v2rayfree/main/README.md
 https://raw.githubusercontent.com/aiboboxx/v2rayfree/master/README.md
-https://raw.githubusercontent.com/v2raynnodes/clashfree/master/clash.yaml
-https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml
 https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/clash.yaml
 https://raw.githubusercontent.com/tglaoshiji/nodeshare/master/clash.yaml
 https://raw.githubusercontent.com/bzfq21/proxy-singbox/master/proxies.yaml
