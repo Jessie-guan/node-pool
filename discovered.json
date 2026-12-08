@@ -382,5 +382,13 @@
  "https://raw.githubusercontent.com/cmontage/proxyrules-cm/master/clash.yaml": {
   "found_at": "2026-12-06 11:44",
   "nodes": 12
+ },
+ "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml": {
+  "found_at": "2026-12-08 01:24",
+  "nodes": 109
+ },
+ "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/master/clash.yaml": {
+  "found_at": "2026-12-08 01:24",
+  "nodes": 109
  }
 }

@@ -133,3 +133,7 @@ https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml
 https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/master/clash.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml
+
+# ===== 自动发现 2026-12-08 01:24 =====
+https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
+https://raw.githubusercontent.com/lemonnova/free-clash-nodes/master/clash.yaml
