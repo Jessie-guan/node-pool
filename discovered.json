@@ -390,5 +390,13 @@
  "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/master/clash.yaml": {
   "found_at": "2026-12-08 01:24",
   "nodes": 109
+ },
+ "https://raw.githubusercontent.com/Mugzx/oh-my-clash/main/config.yaml": {
+  "found_at": "2026-12-09 15:30",
+  "nodes": 38
+ },
+ "https://raw.githubusercontent.com/Mugzx/oh-my-clash/master/config.yaml": {
+  "found_at": "2026-12-09 15:30",
+  "nodes": 38
  }
 }

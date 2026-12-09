@@ -137,3 +137,7 @@ https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml
 # ===== 自动发现 2026-12-08 01:24 =====
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/master/clash.yaml
+
+# ===== 自动发现 2026-12-09 15:30 =====
+https://raw.githubusercontent.com/Mugzx/oh-my-clash/main/config.yaml
+https://raw.githubusercontent.com/Mugzx/oh-my-clash/master/config.yaml
