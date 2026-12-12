@@ -103,11 +103,7 @@ https://raw.githubusercontent.com/anaer/Sub/master/proxies.yaml
 https://raw.githubusercontent.com/anaer/Sub/main/proxies.yaml
 https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md
-https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/README.md
 https://raw.githubusercontent.com/Pawdroid/Free-servers/master/README.md
-https://raw.githubusercontent.com/free-nodes/v2rayfree/master/README.md
-https://raw.githubusercontent.com/free-nodes/v2rayfree/main/README.md
-https://raw.githubusercontent.com/aiboboxx/v2rayfree/master/README.md
 https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/clash.yaml
 https://raw.githubusercontent.com/tglaoshiji/nodeshare/master/clash.yaml
 https://raw.githubusercontent.com/bzfq21/proxy-singbox/master/proxies.yaml
@@ -133,11 +129,7 @@ https://raw.githubusercontent.com/CatEacc/vps-clash-runbook/main/config.yaml
 https://raw.githubusercontent.com/JesseHug/clash-override/master/config.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/master/clash.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml
-
-# ===== 自动发现 2026-12-08 01:24 =====
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/master/clash.yaml
-
-# ===== 自动发现 2026-12-09 15:30 =====
 https://raw.githubusercontent.com/Mugzx/oh-my-clash/main/config.yaml
 https://raw.githubusercontent.com/Mugzx/oh-my-clash/master/config.yaml
