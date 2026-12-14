@@ -398,5 +398,13 @@
  "https://raw.githubusercontent.com/Mugzx/oh-my-clash/master/config.yaml": {
   "found_at": "2026-12-09 15:30",
   "nodes": 38
+ },
+ "https://raw.githubusercontent.com/v2raydog-node/free-nodes/master/clash.yaml": {
+  "found_at": "2026-12-14 18:01",
+  "nodes": 31
+ },
+ "https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml": {
+  "found_at": "2026-12-14 18:01",
+  "nodes": 31
  }
 }
