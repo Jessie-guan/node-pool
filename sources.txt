@@ -137,3 +137,7 @@ https://raw.githubusercontent.com/Mugzx/oh-my-clash/master/config.yaml
 # ===== 自动发现 2026-12-14 18:01 =====
 https://raw.githubusercontent.com/v2raydog-node/free-nodes/master/clash.yaml
 https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml
+
+# ===== 自动发现 2026-12-16 20:00 =====
+https://raw.githubusercontent.com/zhulinghuanyu/Node/master/clash.yaml
+https://raw.githubusercontent.com/zhulinghuanyu/Node/main/clash.yaml
