@@ -141,3 +141,7 @@ https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml
 # ===== 自动发现 2026-12-16 20:00 =====
 https://raw.githubusercontent.com/zhulinghuanyu/Node/master/clash.yaml
 https://raw.githubusercontent.com/zhulinghuanyu/Node/main/clash.yaml
+
+# ===== 自动发现 2026-12-23 14:18 =====
+https://raw.githubusercontent.com/guo0914/Free-Node/master/clash.yaml
+https://raw.githubusercontent.com/guo0914/Free-Node/main/clash.yaml

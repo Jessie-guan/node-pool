@@ -414,5 +414,13 @@
  "https://raw.githubusercontent.com/zhulinghuanyu/Node/main/clash.yaml": {
   "found_at": "2026-12-16 20:00",
   "nodes": 13
+ },
+ "https://raw.githubusercontent.com/guo0914/Free-Node/master/clash.yaml": {
+  "found_at": "2026-12-23 14:18",
+  "nodes": 31
+ },
+ "https://raw.githubusercontent.com/guo0914/Free-Node/main/clash.yaml": {
+  "found_at": "2026-12-23 14:18",
+  "nodes": 31
  }
 }
