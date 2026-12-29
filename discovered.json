@@ -422,5 +422,13 @@
  "https://raw.githubusercontent.com/guo0914/Free-Node/main/clash.yaml": {
   "found_at": "2026-12-23 14:18",
   "nodes": 31
+ },
+ "https://raw.githubusercontent.com/hamzawih0/zorVPN/master/clash.yaml": {
+  "found_at": "2026-12-29 04:45",
+  "nodes": 65
+ },
+ "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/clash.yaml": {
+  "found_at": "2026-12-29 04:45",
+  "nodes": 65
  }
 }
