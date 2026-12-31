@@ -53,3 +53,5 @@ https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/README.md	2026-12-12 0
 https://raw.githubusercontent.com/free-nodes/v2rayfree/master/README.md	2026-12-12 01:17	连续3次零产出
 https://raw.githubusercontent.com/free-nodes/v2rayfree/main/README.md	2026-12-12 01:17	连续3次零产出
 https://raw.githubusercontent.com/aiboboxx/v2rayfree/master/README.md	2026-12-12 01:17	连续3次零产出
+https://raw.githubusercontent.com/5kind/clash-config/master/config.yaml	2026-12-31 08:05	连续3次零产出
+https://raw.githubusercontent.com/5kind/clash-config/main/config.yaml	2026-12-31 08:05	连续3次零产出
